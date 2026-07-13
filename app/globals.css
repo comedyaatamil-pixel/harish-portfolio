@@ -1,0 +1,223 @@
+@import "tailwindcss";
+
+/* ------------------------------
+   Global Theme
+------------------------------ */
+
+:root {
+  --background: #050816;
+  --foreground: #ffffff;
+
+  --primary: #3b82f6;
+  --secondary: #2563eb;
+
+  --card: rgba(17, 24, 39, 0.65);
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+/* ------------------------------
+   Smooth Scroll
+------------------------------ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ------------------------------
+   Body
+------------------------------ */
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+
+  color: var(--foreground);
+
+  font-family:
+    Inter,
+    Poppins,
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  background:
+    radial-gradient(circle at top right,
+      rgba(59,130,246,.18),
+      transparent 30%),
+
+    radial-gradient(circle at bottom left,
+      rgba(37,99,235,.12),
+      transparent 35%),
+
+    linear-gradient(
+      180deg,
+      #020617 0%,
+      #050816 45%,
+      #0f172a 100%
+    );
+
+  background-attachment: fixed;
+}
+
+/* ------------------------------
+   Selection
+------------------------------ */
+
+::selection {
+  background: #3b82f6;
+  color: white;
+}
+
+/* ------------------------------
+   Scrollbar
+------------------------------ */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 100px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* ------------------------------
+   Images
+------------------------------ */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ------------------------------
+   Links
+------------------------------ */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ------------------------------
+   Glass Effect
+------------------------------ */
+
+.glass {
+  background: rgba(255,255,255,.05);
+
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,.08);
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,.25);
+}
+
+/* ------------------------------
+   Blue Glow
+------------------------------ */
+
+.blue-glow {
+  box-shadow:
+    0 0 25px rgba(59,130,246,.35),
+    0 0 60px rgba(59,130,246,.15);
+}
+
+/* ------------------------------
+   Grid Background
+------------------------------ */
+
+.grid-bg {
+  background-image:
+    linear-gradient(
+      rgba(255,255,255,.04) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,.04) 1px,
+      transparent 1px
+    );
+
+  background-size: 45px 45px;
+}
+
+/* ------------------------------
+   Container
+------------------------------ */
+
+.container {
+  max-width: 1280px;
+  margin: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* ------------------------------
+   Buttons
+------------------------------ */
+
+.btn-primary {
+  background: #2563eb;
+  color: white;
+
+  padding: 14px 30px;
+
+  border-radius: 14px;
+
+  transition: .3s ease;
+}
+
+.btn-primary:hover {
+  background: #3b82f6;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  border: 1px solid rgba(255,255,255,.15);
+
+  padding: 14px 30px;
+
+  border-radius: 14px;
+
+  transition: .3s ease;
+}
+
+.btn-secondary:hover {
+  background: rgba(255,255,255,.08);
+}
+
+/* ------------------------------
+   Cards
+------------------------------ */
+
+.card {
+  background: rgba(17,24,39,.65);
+
+  backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255,255,255,.08);
+
+  border-radius: 24px;
+
+  transition: .35s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+
+  border-color: #3b82f6;
+
+  box-shadow:
+    0 15px 45px rgba(59,130,246,.15);
+}
