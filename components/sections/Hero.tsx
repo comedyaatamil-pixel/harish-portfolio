@@ -44,7 +44,7 @@ export default function Hero() {
   View Projects
 </a>
             <a
-              href="/resume.pdf"
+              href="/projects/resume.docx"
               download
               className="border border-white px-8 py-4 rounded-xl hover:bg-white hover:text-black transition"
             >
